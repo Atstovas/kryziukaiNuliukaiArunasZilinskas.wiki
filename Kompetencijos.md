@@ -53,6 +53,7 @@ Funkcijos gali grąžinti ne tik vieną reikšmę.<br>
 vaizdavimas() => return eilute1, eilute2, eilute3<br>
 vaizdas = vaizdavimas()<br>
 vaizdas: tuple[list[str], list[str], list[str]] = vaizdavimas()
+Iš funkcijos gautą reikšmę galimą automatiškai perduoti kitai funkcijai, o svarbiausia net ne vienai - __didelis atradimas__.
 
 
 
