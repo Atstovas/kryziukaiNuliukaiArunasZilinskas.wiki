@@ -40,7 +40,7 @@ b. masyvas [laime] galėtų būti sugeneruojamas automatiškai. Kaip tai įgyven
 
 # Išvada
 1. __Kintamieji__<br>
-Kintamiesiems aprašyti galima skirtingais variantais. Skirtingas reikšmes priskirti vienoje eilutėje per kablelį. x, y = 0, 1<br>
+Kintamiesiems aprašyti galima skirtingai. Kompaktinis varinatas, kai skirtingos reikšmės priskiriamos vienoje eilutėje per kablelį. x, y = 0, 1<br>
 Funkcijoje galima pritaikyti global kriterijų ir kintamieji bus pasiekiami ne tik funkcijoje.<br>
 pvz. valyti() funkcijoje nunulinami kintamieji: global render, zaidimo_eiga, vaizdas
 2. __Masyvai__<br>
