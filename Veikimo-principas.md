@@ -8,7 +8,7 @@ Gautas rezultatas pasiektas šiais žingsniais:<br>
    a. PyCharm kodo dalis koreguojama ir fotografuojama kiekviena kadrui<br>
    b. Lentelė 3x3 koreguojama kiekvienam kadrui
 2. Paleidžiama funkcija resize, kad iš visų ekrano kopijų iškirptų tik reikiamą dalį
-3. Nuotrauka nuotraukoje - sunkiausia užduotis, nes skirtingai nei praktinėje [užduotyje](https://github.com/robotautas/kursas/wiki/Pillow-u%C5%BEduotys) mano paveikslėliai abu skirtingi tiek Pycharm kodo dalies tiek 3x3 lentelė su pažymėtu elementu, todėl galutiniame kode turėjo būtį ne paprastas ciklas, o ciklas cikle.
+3. Nuotrauka nuotraukoje - sunkiausia užduotis, nes skirtingai nei praktinėje nr.3 [užduotyje](https://github.com/robotautas/kursas/wiki/Pillow-u%C5%BEduotys) mano paveikslėliai abu skirtingi tiek Pycharm kodo dalies tiek 3x3 lentelė su pažymėtu elementu, todėl galutiniame kode turėjo būtį ne paprastas ciklas, o ciklas cikle.
 4. Medžiaga paruošta galutiniams GIF paveikslėlio generavimui - sugeneruojama animacija.
 
 
