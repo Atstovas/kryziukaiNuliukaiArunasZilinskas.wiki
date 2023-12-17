@@ -38,7 +38,8 @@ a. Peržiūrėjus parašytą kodą ir pateikus vizualizaciją, pasidarė akivaiz
 ![masyvas_klaviatura](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/assets/10617975/0bd0d861-87a3-4939-aa7d-60aa1e6173a8)<br>
 b. masyvas [laime] galėtų būti sugeneruojamas automatiškai. Kaip tai įgyvendinta plačiau aprašyta [Veikimo principas](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/wiki/Veikimo-principas) puslapyje.
 
-
+9. Išvada<br>
+Rašant žaidimą įgytos žinios apie masyvų tipus, jų privalumus ir trūkumus, bei praktines panaudojimo galimybes, konkrečioms užduotims spręsti. Manipuliacija su masyvais supaprastina kodą ir sumažina poreikį objektų iteravimui, pvz iš dictionary galima išsitraukti norimą elementą masyvo neiteruojant. Generuojant įstrižainių masyvą pasitarnavo elementų iteravimas iš galo pvz stulp[-1]. Tai leido surasti veidrodinę įstrižainę. 
 
 
 
