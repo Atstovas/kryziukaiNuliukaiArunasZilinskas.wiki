@@ -26,6 +26,10 @@ Kuriant žaidimą reikėjo įgyvendinti užduotis:
 1 - lygmes ciklas kviečia laime elementą, kuris susideda iš trijų elementų. pvz laime[0] = [0,1,2]<br>
 
 6. Parašyti funkciją, kuri kaskart po ėjimo atvaizduotų pasikeitusį tinkliuką.<br>
+![vaizdavimas](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/assets/10617975/4945af7a-71e7-4ac1-a879-ba219301820f)<br>
+Funkcija vaizdavimas() labai griozdiška ir svarbiausia nėra universali, tuo atveju, jeigu pasikeistų tinkliuko dydis iš 3x3 į didesnį nėra galimybės šios funkcijos panaudoti.
+
+
 
 
 
