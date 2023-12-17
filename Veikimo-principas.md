@@ -30,3 +30,9 @@ stulpeliai
 
 ![stulpeliai](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/assets/10617975/db4bb16a-f70e-451b-91b1-fb23122ef9ab)
 
+## Įstrižainių generavimas
+Pagrindinė kvadratinės matricos įstrižainė yra įstrižainė, kuri prasideda kairėje viršuje ir baigiasi dešinėje apačioje.
+istrizaine
+[0,4,8]
+![istrizaines](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/assets/10617975/31d30ebf-0c75-4729-a1bd-2b7afa5b93bc)
+
