@@ -38,7 +38,7 @@ a. Peržiūrėjus parašytą kodą ir pateikus vizualizaciją, pasidarė akivaiz
 ![masyvas_klaviatura](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/assets/10617975/0bd0d861-87a3-4939-aa7d-60aa1e6173a8)<br>
 b. masyvas [laime] galėtų būti sugeneruojamas automatiškai. Kaip tai įgyvendinta plačiau aprašyta [Veikimo principas](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/wiki/Veikimo-principas) puslapyje.
 
-9. Išvada<br>
+# Išvada
 a. __Kintamieji__<br>
 Keliems kintamissiems galima skirtingas reikšmes priskirti per kablelį. x, y = 0, 1<br>
 b. __Masyvai__<br>
