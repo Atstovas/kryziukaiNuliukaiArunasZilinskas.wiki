@@ -35,6 +35,7 @@ Funkcija vaizdavimas() labai griozdiška ir svarbiausia nėra universali, tuo at
 
 8. Optimizacija<br>
 a. Peržiūrėjus parašytą kodą ir pateikus vizualizaciją, pasidarė akivaizdu, kad galima optimizuoti tinkliuko indeksus, kurie atitiktų klaviatūros numeraciją.<br>
+Nereikėtų naudoti dictionary masyvo __{skaiciu_isdestymas}__.<br>
 ![masyvas_klaviatura](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/assets/10617975/0bd0d861-87a3-4939-aa7d-60aa1e6173a8)<br>
 b. masyvas [laime] galėtų būti sugeneruojamas automatiškai. Kaip tai įgyvendinta plačiau aprašyta [Veikimo principas](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/wiki/Veikimo-principas) puslapyje.
 
