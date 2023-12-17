@@ -1,0 +1,34 @@
+# Projektinė dalis
+Kuriant žaidimą reikėjo įgyvendinti užduotis:
+
+1. Nusipiešti tinkliuką 3x3 ant popieriaus ir sužymėti langelius skaičiais, kad atitiktų skaičių klaviatūrą.
+2. Parašyti funkciją, kuri priimtų iš vartotojo paspaustą skaičių, atvaizduotų skaičių klaviatūrą 3x3. Kitu žinksniu priimtą skaičių pakeisti tarpu (nematomais simboliais) - tai pirmoji fazė link paspausto klavišo konvertavimu, į reikiamą X ar O. Paspausto skaičiaus informaciją saugau liste. pvz. vartotojas paspaudžia '7', tinkliuko indeksas 0, todėl stringą '7' reikia paversit digit 0. Iškodavimui ketinau naudoti tris ar keturis listus, bet peržiūrėjus kitus masyvų tipus atradau, kad šiai užduočiai puikiai tinka dictionary masyvas, kurių reikėjo tik dviejų, šiai užduočiai išspręsti. Masyvas __{skaiciu_isdestymas}__ skirtas skaičių klavišui konvertuoti, o __{render}__ masyvo paskirtis lentelės indeksą pakeisti vienu iš trijų simbolių: 'X',' ','O'. 
+
+![kryziukai_nuliukai](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/assets/10617975/f5d34956-139b-4be4-976d-4b9619e7843e)
+![skaiciu_klaviatura](https://p1-ofp.static.pub/fes/cms/2023/01/18/ljjbjgiab2gp0h7hhzwrsek071bqq1196497.png)
+![skaiciu_isdestymas](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/assets/10617975/88805fc3-3549-4e13-875f-87078d519659)
+
+
+
+3. Sudaryti skaičių sąrašus, kurie reprezentuotų laimėjimus:
+
+   a. laimėjimų masyvą __[laime]__ sudarytų: eilutes: [0,1,2],[3,4,5],[6,7,8]; stulpeliai [0,3,6],[1,4,7],[2,5,8]; įstrižainės [0,4,8],[2,4,6]<br>
+   b. reikės parašyti funkciją, kuri iteruotų per šį sąrašą, nes kiekvienas aukščiau parašytas listas gali turėti 6-šias skirtingas kombinacijas<br> t.y. 3 faktoriale: 3 ! = 3 × 2 × 1 = 6<br>
+![laime](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/assets/10617975/7998f8df-0e2f-426d-8f4b-2275d02d4310)
+
+
+4. Parašyti funkciją, kuri saugotų ėjimų eigą ir kas antrą ėjimą kaitaliotų simbolius X ir O.
+
+5. Parašyti funkciją, kuri kaskart po ėjimo lygintų su laimėjimų sąrašu ar įvyko laimėjimas - man tai __sunkiausia užduotis__. Priėjau prie labai griozdiško sprendimo būdo, kur cikle sukasi ar du vidiniai ciklai:<br>
+![patikra](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/assets/10617975/0dfe4fba-a9e4-456e-983f-2c1af5d3b422)<br>
+3 - lygmens ciklas sudarinėja atskirus sąrašus X ir O žaidėjams.<br>
+2 - lygmens ciklas sąrašui __patikra_o__ arba __patikra_x__ pasiekus reikšmę [0,1,1,1] skelbiamas laimėtojas<br>
+1 - lygmes ciklas kviečia laime elementą, kuris susideda iš trijų elementų. pvz laime[0] = [0,1,2]<br>
+
+6. Parašyti funkciją, kuri kaskart po ėjimo atvaizduotų pasikeitusį tinkliuką.<br>
+
+
+
+
+
+
