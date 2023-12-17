@@ -39,8 +39,19 @@ a. Peržiūrėjus parašytą kodą ir pateikus vizualizaciją, pasidarė akivaiz
 b. masyvas [laime] galėtų būti sugeneruojamas automatiškai. Kaip tai įgyvendinta plačiau aprašyta [Veikimo principas](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/wiki/Veikimo-principas) puslapyje.
 
 9. Išvada<br>
-Rašant žaidimą įgytos žinios apie masyvų tipus, jų privalumus ir trūkumus, bei praktines panaudojimo galimybes, konkrečioms užduotims spręsti. Manipuliacija su masyvais supaprastina kodą ir sumažina poreikį objektų iteravimui, pvz iš dictionary galima išsitraukti norimą elementą masyvo neiteruojant. Generuojant įstrižainių masyvą pasitarnavo elementų iteravimas iš galo pvz stulp[-1]. Tai leido surasti veidrodinę įstrižainę. 
+a. Kintamieji<br>
+Keliems kintamissiems galima skirtingas reikšmes priskirti per kablelį. x, y = 0
 
+b. __Masyvai__<br>
+Rašant žaidimą įgytos žinios apie masyvų tipus, jų privalumus ir trūkumus, bei praktines panaudojimo galimybes, konkrečioms užduotims spręsti. Manipuliacija su masyvais supaprastina kodą ir sumažina poreikį objektų iteravimui.<br> 
+pvz. Iš dictionary galima išsitraukti norimą elementą masyvo neiteruojant. Generuojant įstrižainių masyvą pasitarnavo elementų iteravimas iš galo pvz stulp[-1]. Tai leido surasti veidrodinę įstrižainę. Panaudojau listo STEP funkciją automatiniam stulpelių generavimui.<br>
+c. __Ciklai__<br>
+Galima sukti ciklus su viduje esančiais ciklais, taip vienu ciklu išsprendžiama kompleksinė užduotis, bet apsunkina kodo skaitymą.<br>
+d. __Funkcijos__<br>
+Funkcijos gali grąžinti ne tik vieną reikšmę.<br> 
+vaizdavimas() => return eilute1, eilute2, eilute3<br>
+vaizdas = vaizdavimas()<br>
+vaizdas: tuple[list[str], list[str], list[str]] = vaizdavimas()
 
 
 
