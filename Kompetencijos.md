@@ -39,14 +39,14 @@ a. Peržiūrėjus parašytą kodą ir pateikus vizualizaciją, pasidarė akivaiz
 b. masyvas [laime] galėtų būti sugeneruojamas automatiškai. Kaip tai įgyvendinta plačiau aprašyta [Veikimo principas](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/wiki/Veikimo-principas) puslapyje.
 
 # Išvada
-a. __Kintamieji__<br>
+1. __Kintamieji__<br>
 Keliems kintamissiems galima skirtingas reikšmes priskirti per kablelį. x, y = 0, 1<br>
-b. __Masyvai__<br>
+2. __Masyvai__<br>
 Rašant žaidimą įgytos žinios apie masyvų tipus, jų privalumus ir trūkumus, bei praktines panaudojimo galimybes, konkrečioms užduotims spręsti. Manipuliacija su masyvais supaprastina kodą ir sumažina poreikį objektų iteravimui.<br> 
 pvz. Iš dictionary galima išsitraukti norimą elementą masyvo neiteruojant. Generuojant įstrižainių masyvą pasitarnavo elementų iteravimas iš galo pvz __stulp[-1]__. Tai leido surasti veidrodinę įstrižainę. Panaudojau listo __STEP__ funkciją automatiniam stulpelių generavimui.<br>
-c. __Ciklai__<br>
+3. __Ciklai__<br>
 Galima sukti ciklus su viduje esančiais ciklais, taip vienu ciklu išsprendžiama kompleksinė užduotis, bet apsunkina kodo skaitymą.<br>
-d. __Funkcijos__<br>
+4. __Funkcijos__<br>
 Funkcijos gali grąžinti ne tik vieną reikšmę.<br> 
 vaizdavimas() => return eilute1, eilute2, eilute3<br>
 vaizdas = vaizdavimas()<br>
