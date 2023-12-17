@@ -40,7 +40,9 @@ b. masyvas [laime] galėtų būti sugeneruojamas automatiškai. Kaip tai įgyven
 
 # Išvada
 1. __Kintamieji__<br>
-Keliems kintamissiems galima skirtingas reikšmes priskirti per kablelį. x, y = 0, 1<br>
+Kintamiesiems aprašyti galima skirtingais variantais. Skirtingas reikšmes priskirti vienoje eilutėje per kablelį. x, y = 0, 1<br>
+Funkcijoje galima pritaikyti global kriterijų ir kintamieji bus pasiekiami ne tik funkcijoje.<br>
+pvz. valyti() funkcijoje nunulinami kintamieji: global render, zaidimo_eiga, vaizdas
 2. __Masyvai__<br>
 Rašant žaidimą įgytos žinios apie masyvų tipus, jų privalumus ir trūkumus, bei praktines panaudojimo galimybes, konkrečioms užduotims spręsti. Manipuliacija su masyvais supaprastina kodą ir sumažina poreikį objektų iteravimui.<br> 
 pvz. Iš dictionary galima išsitraukti norimą elementą masyvo neiteruojant. Generuojant įstrižainių masyvą pasitarnavo elementų iteravimas iš galo pvz __stulp[-1]__. Tai leido surasti veidrodinę įstrižainę. Panaudojau listo __STEP__ funkciją automatiniam stulpelių generavimui.<br>
