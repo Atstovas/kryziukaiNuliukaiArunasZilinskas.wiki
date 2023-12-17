@@ -27,7 +27,16 @@ Kuriant žaidimą reikėjo įgyvendinti užduotis:
 
 6. Parašyti funkciją, kuri kaskart po ėjimo atvaizduotų pasikeitusį tinkliuką.<br>
 ![vaizdavimas](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/assets/10617975/4945af7a-71e7-4ac1-a879-ba219301820f)<br>
-Funkcija vaizdavimas() labai griozdiška ir svarbiausia nėra universali, tuo atveju, jeigu pasikeistų tinkliuko dydis iš 3x3 į didesnį nėra galimybės šios funkcijos panaudoti.
+Funkcija vaizdavimas() labai griozdiška ir svarbiausia nėra universali, tuo atveju, jeigu pasikeistų tinkliuko dydis iš 3x3 į didesnį - nėra galimybės šios funkcijos panaudoti.<br>
+
+7. Pagrindinis Žaidimo ciklas while True<br>
+
+![while_True](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/assets/10617975/61ea6aa4-cfdd-48e3-a134-41a5b72130bb)
+
+8. Optimizacija<br>
+a. Peržiūrėjus parašytą kodą ir pateikus vizualizaciją, pasidarė akivaizdu, kad galima optimizuoti tinkliuko indeksus, kurie atitiktų klaviatūros numeraciją.<br>
+![masyvas_klaviatura](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/assets/10617975/0bd0d861-87a3-4939-aa7d-60aa1e6173a8)<br>
+b. masyvas [laime] galėtų būti sugeneruojamas automatiškai. Kaip tai įgyvendinta plačiau aprašyta [Veikimo principas](https://github.com/Atstovas/kryziukaiNuliukaiArunasZilinskas/wiki/Veikimo-principas) puslapyje.
 
 
 
